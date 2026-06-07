@@ -1,0 +1,11 @@
+body { font-family: Arial, Helvetica, sans-serif; margin: 0; padding: 0; }
+header { background:#222; color:#fff; padding:12px 16px; display:flex; justify-content:space-between; align-items:center }
+main { display:flex; gap:20px; padding:16px }
+#products { flex:2; display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:12px }
+.product { border:1px solid #ddd; padding:12px; border-radius:6px }
+.product h3 { margin:0 0 6px }
+.price { font-weight:700; margin:8px 0 }
+#cart { width:260px; border-left:1px solid #eee; padding-left:16px }
+.cart-item { border-bottom:1px solid #f0f0f0; padding:8px 0 }
+button { background:#1976d2; color:#fff; border:none; padding:8px 10px; border-radius:4px; cursor:pointer }
+button.remove { background:#e53935 }
